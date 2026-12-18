@@ -25,3 +25,7 @@ Ingénieur Supélec (1999), j'ai commencé par développer des sites e-commerce 
 - Articles sur [Medium](https://medium.com/@gsautereau)
 - [LinkedIn](https://www.linkedin.com/in/guillaume-sautereau/)
 - [X / Twitter](https://x.com/gsautereau)
+
+### Divers
+
+- [Interview by Magenticians](https://magenticians.com/guillaume-sautereau-interview) "Saluez Guillaume Sautereau – Our Very First Frenchman with Magenticians" (2019)
